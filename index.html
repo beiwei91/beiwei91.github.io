@@ -1,263 +1,89 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>北纬91 · beiwei91</title>
-    <meta name="description" content="beiwei91（北纬91）的主页：做过的东西、技能、几个爱好。">
-    <meta name="author" content="beiwei91">
-    <link rel="canonical" href="https://beiwei91.github.io/">
-    <meta name="theme-color" content="#f1f2f0" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="zh_CN">
-    <meta property="og:title" content="北纬91 · beiwei91">
-    <meta property="og:description" content="做过的东西、技能、几个爱好。">
-    <meta property="og:url" content="https://beiwei91.github.io/">
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="assets/style.css">
-</head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>北纬91 · 个人主页</title>
+<meta name="description" content="北纬91的个人作品、计算机学习笔记和音乐日常。">
+<link rel="icon" href="assets/favicon.svg"><link rel="canonical" href="https://beiwei91.github.io/">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#ebece7;color:#21272b;font:1rem/1.75 "DM Sans","Microsoft YaHei",system-ui,sans-serif}a{color:inherit;text-underline-offset:.32em}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #dd7656;outline-offset:4px}.skip{position:absolute;z-index:5;left:1rem;top:-5rem;background:white}.skip:focus{top:1rem}
+.hero{position:relative;isolation:isolate;background:radial-gradient(ellipse at 67% 48%,#323143,#151824 65%);color:#f9f7f0;overflow:hidden;min-height:clamp(620px,90svh,950px);display:flex;flex-direction:column}.frame{width:min(1320px,88%);margin:auto}.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.top,.deck,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem}.top{padding:1.4rem 0;border-bottom:1px solid #ffffff30}.top a,footer a{text-decoration:none}.top strong{font:italic bold 1.5rem Georgia,serif}.top nav,footer nav{display:flex;gap:1.4rem}.hero .frame{margin:0 auto}.hero .intro{margin:auto 0;padding:4rem 0;width:max-content;max-width:100%;pointer-events:none}.hero h1{margin:0;font:500 clamp(4.2rem,9vw,9.6rem)/1 "Songti SC",SimSun,serif;letter-spacing:-.09em}.hero h1 i{font:italic .99em/1 Georgia,serif}.intro p{margin:1.3rem 0 0;max-width:23em;text-wrap:balance}.hero .stage{flex:1;display:flex;min-height:420px}.deck{border-top:1px solid #ffffff30;padding:1rem 0;color:#d9d9e5;font-size:.9rem}.deck button{font:inherit;color:inherit;background:transparent;border:1px solid #aaa7b6;padding:.25rem 1rem;border-radius:2rem;cursor:pointer}
+main{padding:clamp(3rem,7vw,8rem) 0}.work,.bio{display:grid;grid-template-columns:1fr 2fr;gap:5%}h2{margin:0;font:500 clamp(2rem,4vw,4rem)/1.2 "Songti SC",SimSun,serif;letter-spacing:-.05em}details{border-top:1px solid #a7aba6}details:last-child{border-bottom:1px solid #a7aba6}summary{list-style:none;position:relative;cursor:pointer;padding:1.25rem 2rem 1.25rem 0;font-size:clamp(1.15rem,2vw,1.8rem);font-weight:600;transition:color .2s}summary:hover{color:#854329}summary::-webkit-details-marker{display:none}summary:after{content:'+';position:absolute;right:.2rem;top:50%;transform:translateY(-50%);font-weight:400}details[open] summary:after{content:'−'}summary small{display:block;font:normal .85rem/1.5 system-ui;color:#535b57}details p{margin:0;padding:0 2rem 1.5rem 0;max-width:42em}details[open] p{animation:open .3s ease-out}@keyframes open{from{opacity:.2;transform:translateY(-5px)}}.bio{margin-top:6rem}.bio p{max-width:38em;margin:0 0 1rem}.bio a{margin-right:1rem}footer{border-top:1px solid #a7aba6;padding:1.5rem 0}footer a:hover,.top a:hover{text-decoration:underline}
+@media(max-width:700px){.frame{width:88%}.hero{min-height:670px}.hero .intro{align-self:flex-start;margin:0;padding-top:3.5rem}.intro p{max-width:17em}.work,.bio{display:block}h2{margin-bottom:1.5rem}.bio{margin-top:4rem}.top nav{gap:1rem}.deck{gap:.5rem}.deck button{white-space:nowrap}.hero .stage{min-height:480px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+.spotlight,.chapter{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:7%;padding:3.5rem 0;border-bottom:1px solid #a7aba6}.spotlight{padding-top:0}.spotlight h2{font-size:clamp(2.4rem,5vw,5rem)}.spotlight h3,.entries h3,.life h3{font-size:1.35rem;margin:0}.meta,article small{color:#545a55}.actions,.elsewhere{display:flex;gap:1.25rem;flex-wrap:wrap;align-items:center}.actions a:first-child{background:#292936;color:white;padding:.45rem 1rem;border-radius:2rem;text-decoration:none}.entries article+article{border-top:1px solid #c6c8c1;padding-top:1.35rem;margin-top:1.35rem}.entries p,.life p{margin:.55rem 0}.life{background:#272738;color:#f7f1ef;padding:clamp(1.6rem,5vw,4rem);margin-top:3.5rem}.life-grid{display:grid;grid-template-columns:1fr 1fr;gap:6%;margin-top:2.5rem}.top nav{flex-wrap:wrap}@media(max-width:700px){.spotlight,.chapter,.life-grid{grid-template-columns:1fr;gap:1.25rem}.chapter{padding:2.4rem 0}.life-grid{margin-top:1.4rem}.top nav{gap:.65rem}.top{gap:.5rem}.hero .intro p{max-width:20em}}
+</style></head>
+<body id="top"><a class="skip" href="#main">跳到作品</a>
+<header class="hero"><canvas aria-hidden="true"></canvas>
+<div class="frame top"><strong>beiwei91</strong><nav aria-label="主导航"><a href="#main">作品</a><a href="#study">学习</a><a href="#life">日常</a><a href="https://beiwei91.github.io/myblog/">博客</a></nav></div>
+<div class="frame stage"><div class="intro"><h1>北纬<i>91</i></h1><p>写点自己用的小工具，弹点喜欢的歌。<br>这里放我的作品，也聊聊电脑之外的事。</p></div></div>
+<div class="frame deck"><span>六弦 · 点按可拨动</span><button type="button" hidden>拨弦</button></div></header>
+<main id="main" class="frame">
+<section class="spotlight"><div><p class="meta">个人作品 · JavaScript</p><h2>我用它写了<br>自己的简历。</h2></div><div><h3>resume-generator</h3><p>写简历时，我做了一个自己能用上的小工具。内容写在 Markdown 里，模板、主题色、字号、行距和照片大小放在文件开头。改版式时，可以继续用同一份正文。</p><p>这个项目用的是 AI 辅助开发。我定需求，代码主要由 AI 写，再由我验收。后来我用它生成了自己的简历，也把工具放到了网上。</p><div class="actions"><a href="https://beiwei91.github.io/resume-generator/">试用生成器</a><a href="https://github.com/beiwei91/resume-generator">查看源码</a></div></div></section>
+<section class="chapter"><h2>其他实践</h2><div class="entries"><article><small>课程设计 · 2025.05–06</small><h3>让数千条记录可以按类别查询</h3><p>数据是数千条灾害点记录。我用 MySQL 建表、批量导入，并为查询字段建了索引。Spring Boot 接口负责查询和分类过滤，前端用 Leaflet 标出位置，再用 ECharts 显示分类统计。</p></article><article><small>团队项目 · 2025.09–11</small><h3>给古村落消防项目准备底图数据</h3><p>团队需要能在系统里使用的建筑和道路数据。我负责矢量化采集，在 ArcGIS 里对着底图逐个描出建筑轮廓和道路，再把整理好的数据交给队友。</p></article><article><small>个人实验 · 2025.12</small><h3>一次搁置的点云实验</h3><p>我也试过用 AI 辅助写 C++，想从 LAS 点云做三维重建。这个尝试后来搁置了，仓库里留下的是当时的代码。</p><a href="https://github.com/beiwei91/lasProcess">浏览 lasProcess</a></article></div></section>
+<section class="chapter" id="study"><h2>课外学的计算机</h2><div class="entries"><article><h3>从 C/C++ 和数据结构开始</h3><p>课上接触了数据结构和面向对象程序设计。课外继续学算法设计与分析，用 C/C++ 写常用数据结构和算法练习。</p></article><article><h3>往计算机内部多看一层</h3><p>我在课程之外自学了计算机组成原理、操作系统和计算机网络。做课设时则接触到另一组具体问题：数据怎么存，接口怎么查，前端拿到结果后怎么显示。</p></article><article><h3>平时用的工具</h3><p>用 Git 管理代码，用 Linux 常用命令处理开发环境里的事情。写小工具和调试时也会用 Cursor、ChatGPT 或 Claude，简历生成器就是其中一个例子。</p></article></div></section>
+<section class="life" id="life"><h2>关掉编辑器以后</h2><div class="life-grid"><article><h3>弹琴和听歌</h3><p>小学四年级开始弹木吉他，后来换成电吉他，也和别人组过乐队。平时常听日摇和 J-POP，要选一个最喜欢的名字，是 Yorushika。</p></article><article><h3>游戏、动漫和咖啡</h3><p>游戏会玩《明日方舟》和《怪物猎人》。也看动漫，最早是哪部让我入坑的，已经记不清了。咖啡也喝，没什么特别的偏好。</p></article></div></section>
+<section class="chapter"><h2>在别处</h2><div class="elsewhere"><a href="https://beiwei91.github.io/myblog/">读我的博客</a><a href="https://github.com/beiwei91">浏览 GitHub</a><a href="https://github.com/beiwei91/myblog">博客源码</a><a href="https://github.com/beiwei91/beiwei91.github.io">主页源码</a></div></section></main>
+<footer class="frame"><span>© 北纬91</span><a href="#top">回到页首</a></footer>
+<script>
+const hero = document.querySelector('.hero');
+const canvas = hero.querySelector('canvas');
+const pen = canvas.getContext('2d');
+const button = hero.querySelector('button');
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+let width, height, frame, started, origin = .54, variation = 0;
 
-<body>
-    <a class="skip-link" href="#main">跳到主要内容</a>
+function draw(now) {
+  const elapsed = (now - started) / 1000;
+  const moving = !reduced.matches && elapsed < 3;
+  pen.clearRect(0, 0, width, height);
+  const narrow = width < 700;
+  const start = narrow ? -.18 * width : .32 * width;
+  const span = width * (narrow ? 1.4 : .8);
+  for (let string = 0; string < 6; string++) {
+    const base = height * (narrow ? .58 : .39) + string * height * .046;
+    for (let echo = 0; echo < 9; echo++) {
+      pen.beginPath();
+      for (let step = 0; step <= 190; step++) {
+        const x = step / 190;
+        const envelope = Math.pow(Math.sin(Math.PI * x), 1.7);
+        const vibration = Math.sin(x * 11 + string * .38 + echo * .095 + variation);
+        const pulse = moving ? Math.exp(-elapsed * 1.6 - 2 * Math.abs(origin - x)) * Math.sin(18 * x - elapsed * 11) : 0;
+        const y = base + height * envelope * (.105 * vibration + .07 * pulse) - x * height * .09;
+        if (step === 0) pen.moveTo(start, y);
+        else pen.lineTo(start + span * x, y);
+      }
+      pen.strokeStyle = 'hsla(' + (255 - string * 43) + ',78%,77%,' + (echo === 4 ? .93 : .24) + ')';
+      pen.stroke();
+    }
+  }
 
-    <div class="cover">
-        <!-- 唱片：纯装饰，z-index:-1 压在所有文字下面，从封套右上角露出一角 -->
-        <div class="record-wrap">
-            <svg class="record" aria-hidden="true" focusable="false" viewBox="0 0 400 400">
-                <g transform="translate(200 200)" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke">
-                    <circle r="196" opacity="0.5"/>
-                    <circle r="189" opacity="0.26"/>
-                    <circle r="181" opacity="0.31"/>
-                    <circle r="176" opacity="0.22"/>
-                    <circle r="167" opacity="0.28"/>
-                    <circle r="161" opacity="0.19"/>
-                    <circle r="152" opacity="0.33"/>
-                    <circle r="147" opacity="0.24"/>
-                    <circle r="139" opacity="0.29"/>
-                    <circle r="133" opacity="0.21"/>
-                    <circle r="124" opacity="0.35"/>
-                    <circle r="119" opacity="0.25"/>
-                    <circle r="110" opacity="0.3"/>
-                    <circle r="104" opacity="0.2"/>
-                    <circle r="96" opacity="0.32"/>
-                    <circle r="91" opacity="0.23"/>
-                    <circle r="82" opacity="0.27"/>
-                    <circle r="77" opacity="0.36"/>
-                    <circle r="68" opacity="0.22"/>
-                    <circle r="63" opacity="0.3"/>
-                    <circle r="54" opacity="0.19"/>
-                    <circle r="49" opacity="0.34"/>
-                    <circle r="46" opacity="0.41"/>
-                </g>
-                <g transform="translate(200 200)" stroke="currentColor" stroke-width="1.2" opacity="0.5" vector-effect="non-scaling-stroke">
-                    <line x1="196" y1="0" x2="170" y2="0"/>
-                    <line x1="60.57" y1="186.41" x2="52.54" y2="161.68"/>
-                    <line x1="-158.56" y1="115.21" x2="-137.53" y2="99.93"/>
-                    <line x1="-158.56" y1="-115.21" x2="-137.53" y2="-99.93"/>
-                    <line x1="60.57" y1="-186.41" x2="52.54" y2="-161.68"/>
-                </g>
-                <circle cx="200" cy="200" r="44" fill="none" stroke="var(--blue)" stroke-width="0.8" opacity="0.7"/>
-                <circle cx="200" cy="200" r="38" fill="var(--blue)"/>
-                <circle cx="200" cy="200" r="3.5" fill="var(--paper)"/>
-            </svg>
-        </div>
-
-        <header class="sleeve col">
-            <h1>北纬91</h1>
-            <p class="handle">beiwei91</p>
-            <p class="line">专业是地理信息科学，方向是计算机。</p>
-            <p class="lede">
-                课外的几门计算机核心课都是自己看的。
-                自己也写点小东西，课设和团队项目也做过。
-                剩下的时间弹吉他、看动漫、打游戏。
-            </p>
-            <div class="spine">
-                <p class="span">2023—2027</p>
-                <nav class="faces" aria-label="页面导航">
-                    <a href="#side-a">A 面</a>
-                    <a href="#side-b">B 面</a>
-                </nav>
-            </div>
-        </header>
-
-        <main id="main" class="col">
-
-            <section id="side-a" class="side">
-                <h2>A 面</h2>
-                <ol class="tracks" role="list">
-                    <li class="track">
-                        <div class="track-head">
-                            <span class="track-no" aria-hidden="true"></span>
-                            <span class="track-title">resume-generator（简历生成器）</span>
-                            <span class="leader" aria-hidden="true"></span>
-                            <span class="track-meta">2026.09–至今</span>
-                        </div>
-                        <p class="track-note">
-                            个人项目，vibe coding 出来的。需求我自己定，代码大部分交给 AI 写。
-                            挂到 GitHub 上，有 4 个 star。
-                        </p>
-                        <p class="track-credits">JavaScript、AI 辅助开发</p>
-                    </li>
-                    <li class="track">
-                        <div class="track-head">
-                            <span class="track-no" aria-hidden="true"></span>
-                            <span class="track-title">古村落智慧消防系统</span>
-                            <span class="leader" aria-hidden="true"></span>
-                            <span class="track-meta">2025.09–2025.11</span>
-                        </div>
-                        <p class="track-note">
-                            团队项目。我负责<strong>矢量化数据采集</strong>，
-                            用 ArcGIS 把古村落的建筑物、道路描成矢量数据，给队友用。
-                        </p>
-                        <p class="track-credits">ArcGIS、矢量化、数据采集</p>
-                    </li>
-                    <li class="track">
-                        <div class="track-head">
-                            <span class="track-no" aria-hidden="true"></span>
-                            <span class="track-title">地质灾害分布可视化</span>
-                            <span class="leader" aria-hidden="true"></span>
-                            <span class="track-meta">2025.05–2025.06</span>
-                        </div>
-                        <p class="track-note">
-                            课设。Spring Boot 写了灾害点数据的查询和分类过滤接口，
-                            MySQL 建表、批量导入数千条数据，查询字段建了索引；
-                            Leaflet 做地图叠加，ECharts 出统计图。
-                        </p>
-                        <p class="track-credits">Spring Boot、MySQL、Leaflet、ECharts</p>
-                    </li>
-                </ol>
-            </section>
-
-            <section id="side-b" class="side">
-                <h2>B 面</h2>
-                <ol class="tracks lines" role="list">
-                    <li class="track">
-                        <div class="track-head">
-                            <span class="track-no" aria-hidden="true"></span>
-                            <span class="track-title">弹吉他。小学四年级开始，木吉他，现在主要玩电吉他，组过乐队，但弹得不算好</span>
-                        </div>
-                    </li>
-                    <li class="track">
-                        <div class="track-head">
-                            <span class="track-no" aria-hidden="true"></span>
-                            <span class="track-title">日摇和 J-POP，最喜欢 <strong>Yorushika</strong></span>
-                        </div>
-                    </li>
-                    <li class="track">
-                        <div class="track-head">
-                            <span class="track-no" aria-hidden="true"></span>
-                            <span class="track-title">看动漫，入坑作不太记得了</span>
-                        </div>
-                    </li>
-                    <li class="track">
-                        <div class="track-head">
-                            <span class="track-no" aria-hidden="true"></span>
-                            <span class="track-title">游戏：明日方舟、怪物猎人</span>
-                        </div>
-                    </li>
-                    <li class="track">
-                        <div class="track-head">
-                            <span class="track-no" aria-hidden="true"></span>
-                            <span class="track-title">咖啡，没什么特别的偏好</span>
-                        </div>
-                    </li>
-                </ol>
-            </section>
-
-            <section id="credits" class="credits">
-                <h2>制作名单</h2>
-                <dl class="credits-list">
-                    <div>
-                        <dt>课程外自学</dt>
-                        <dd>计算机网络、计算机组成原理、操作系统、算法设计</dd>
-                    </div>
-                    <div>
-                        <dt>写代码</dt>
-                        <dd>C / C++，常用语法、数据结构、算法实现</dd>
-                    </div>
-                    <div>
-                        <dt>后端、数据库</dt>
-                        <dd>Spring Boot 写接口；MySQL 建表、增删改查、基础索引</dd>
-                    </div>
-                    <div>
-                        <dt>地图、图表</dt>
-                        <dd>ArcGIS 矢量化与常规空间数据处理；Leaflet 地图；ECharts 图表</dd>
-                    </div>
-                    <div>
-                        <dt>AI 辅助开发</dt>
-                        <dd>resume-generator 就是这么做出来的，我定需求、AI 写代码，最后挂到 GitHub</dd>
-                    </div>
-                    <div>
-                        <dt>平时在用的</dt>
-                        <dd>Git、Linux 常用命令；ChatGPT / Claude / DeepSeek / Cursor</dd>
-                    </div>
-                </dl>
-            </section>
-
-        </main>
-
-        <footer class="col">
-            <section id="repos" class="repos">
-                <h2>我的仓库</h2>
-                <ul class="elsewhere">
-                    <li>
-                        <a href="https://github.com/beiwei91/resume-generator" target="_blank" rel="noopener noreferrer">resume-generator</a>
-                        <span class="repo-desc">简历生成器 · JavaScript · 4 stars</span>
-                    </li>
-                    <li>
-                        <a href="https://github.com/beiwei91/lasProcess" target="_blank" rel="noopener noreferrer">lasProcess</a>
-                        <span class="repo-desc">C++</span>
-                    </li>
-                    <li>
-                        <a href="https://github.com/beiwei91/myblog" target="_blank" rel="noopener noreferrer">myblog</a>
-                        <span class="repo-desc">博客源码 · HTML</span>
-                    </li>
-                    <li>
-                        <a href="https://github.com/beiwei91/beiwei91.github.io" target="_blank" rel="noopener noreferrer">beiwei91.github.io</a>
-                        <span class="repo-desc">本站源码</span>
-                    </li>
-                    <li class="elsewhere-links">
-                        <a href="https://github.com/beiwei91" target="_blank" rel="noopener noreferrer">github.com/beiwei91</a>
-                        <span class="sep">·</span>
-                        <a href="https://beiwei91.github.io/myblog/" target="_blank" rel="noopener noreferrer">博客</a>
-                    </li>
-                </ul>
-            </section>
-            <div class="colophon">
-                <p class="note">© beiwei91</p>
-                <!-- 唱片背面的条形码：纯装饰，不带任何数字与文字 -->
-                <svg class="barcode" aria-hidden="true" focusable="false" viewBox="0 0 120 28" fill="currentColor">
-                        <rect x="2.5" y="0" width="2" height="28"/>
-                        <rect x="7.42" y="0" width="1.5" height="28"/>
-                        <rect x="11.83" y="0" width="1" height="28"/>
-                        <rect x="15.75" y="0" width="2.5" height="28"/>
-                        <rect x="23.25" y="0" width="1" height="28"/>
-                        <rect x="27.17" y="0" width="1.5" height="28"/>
-                        <rect x="31.58" y="0" width="2" height="28"/>
-                        <rect x="36.5" y="0" width="1" height="28"/>
-                        <rect x="40.42" y="0" width="1" height="28"/>
-                        <rect x="45.92" y="0" width="2.5" height="28"/>
-                        <rect x="51.33" y="0" width="1.5" height="28"/>
-                        <rect x="55.75" y="0" width="1" height="28"/>
-                        <rect x="59.67" y="0" width="2" height="28"/>
-                        <rect x="67.17" y="0" width="1" height="28"/>
-                        <rect x="71.08" y="0" width="2.5" height="28"/>
-                        <rect x="76.5" y="0" width="1.5" height="28"/>
-                        <rect x="80.92" y="0" width="1" height="28"/>
-                        <rect x="86.42" y="0" width="2" height="28"/>
-                        <rect x="91.33" y="0" width="1" height="28"/>
-                        <rect x="95.25" y="0" width="1.5" height="28"/>
-                        <rect x="101.75" y="0" width="2.5" height="28"/>
-                        <rect x="107.17" y="0" width="1" height="28"/>
-                        <rect x="111.08" y="0" width="1.5" height="28"/>
-                        <rect x="115.5" y="0" width="2" height="28"/>
-                </svg>
-            </div>
-        </footer>
-    </div>
-
-</body>
-
-</html>
+  frame = moving ? requestAnimationFrame(draw) : 0;
+}
+function excite(x) {
+  origin = Math.max(0, Math.min(1, x));
+  started = performance.now();
+  if (!frame) draw(started);
+}
+function resize() {
+  width = hero.clientWidth;
+  height = hero.clientHeight;
+  const scale = Math.min(devicePixelRatio || 1, 2);
+  canvas.width = Math.round(width * scale);
+  canvas.height = Math.round(height * scale);
+  pen.setTransform(scale, 0, 0, scale, 0, 0);
+  cancelAnimationFrame(frame);
+  started = -4000;
+  draw(performance.now());
+}
+if (pen) {
+  resize();
+  new ResizeObserver(resize).observe(hero);
+  reduced.addEventListener('change', resize);
+  button.hidden = false;
+  button.addEventListener('click', () => { variation += .65; excite(.55); });
+  hero.addEventListener('pointerdown', event => {
+    if (!event.target.closest('button,a') && !reduced.matches) excite((event.clientX / width - (width < 700 ? -.13 : .26)) / (width < 700 ? 1.28 : .85));
+  });
+}
+</script></body></html>
